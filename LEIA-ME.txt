@@ -1,0 +1,45 @@
+ODONTO MINAS — PERSONALIZAÇÃO
+
+FOTOS
+Adicione as imagens nas pastas e com os nomes abaixo. Os espaços de imagem
+mostram um marcador até o arquivo correspondente ser adicionado.
+
+Logo:       Logo-azul-claro.png (transparente e usada no cabeçalho)
+Original:   Logo.png
+Clínica:    assets/clinica/recepcao.jpg
+
+Equipe:
+assets/equipe/uarlei-de-oliveira.jpg
+assets/equipe/heraclito-borges.jpg
+assets/equipe/janayna-araujo.jpg
+assets/equipe/brunna-mendes.jpg
+assets/equipe/larissa-souza.jpg
+assets/equipe/milena-da-silva.jpg
+
+Publicações do Instagram (20 mais recentes, da mais nova à mais antiga):
+assets/procedimentos/instagram-01.jpg a instagram-20.jpg
+Cada imagem abre a publicação original do Instagram ao ser selecionada.
+
+AVALIAÇÕES DO GOOGLE
+A seção exibe a nota 5,0 e 314 avaliações, conforme consulta em 16/12/2026.
+Esse número é estático e precisa ser atualizado manualmente. O botão abre o
+perfil da clínica no Google para mostrar os comentários originais. A página
+apresenta cinco avaliações de 5 estrelas, reproduzidas com autorização e sem
+exibir os nomes dos autores.
+
+LOCALIZAÇÃO
+Praça Dep. Cândido Ulhoa, 254 – Centro, Paracatu – MG, 38600-266.
+O botão "Abrir no Google Maps" direciona para o perfil da clínica no Maps.
+
+Para usar outros nomes ou formatos de arquivo, altere o atributo src da
+imagem correspondente em index.html.
+
+CONTATO
+O WhatsApp está configurado para o número informado (38 9916-1678), com uma
+mensagem pronta para agendar uma avaliação gratuita. Se precisar alterá-lo,
+edite WHATSAPP_NUMBER no início de script.js, incluindo país e DDD, só números.
+O link do Instagram já abre @clinicas.odontominas. Para alterá-lo, edite
+INSTAGRAM_URL no início de script.js.
+
+Abra index.html no navegador para visualizar o site. As fontes personalizadas
+são carregadas do Google Fonts; sem conexão, serão usadas fontes alternativas.
