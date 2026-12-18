@@ -114,11 +114,20 @@ summary{font-weight:700;color:#0b2a4a;cursor:pointer}details p{margin:10px 0 0}
 footer{background:#0b2a4a;color:#dff6fa;padding:32px 0;margin-top:26px}footer a{color:#7fe0ee}
 .small{font-size:.92rem;color:#47657c}.crumb{font-size:.92rem;margin:0 0 16px}
 @media(max-width:640px){.hero h1{font-size:1.65rem}nav a{margin:0 12px 0 0}.card{padding:20px}}
+
+.brand{display:inline-flex;align-items:center}.brand-logo{display:block;width:200px;max-width:58vw;height:auto;object-fit:contain}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:54px;background:linear-gradient(110deg,#277bff,#16b8db);color:#fff;font-size:14px;font-weight:700;text-decoration:none;padding:0 26px;border-radius:999px;box-shadow:0 9px 28px rgba(27,139,255,.28);transition:background .2s ease,transform .2s ease,box-shadow .2s ease}
+.btn:hover{background:linear-gradient(110deg,#1768e8,#09a7d1);color:#fff;transform:translateY(-2px);box-shadow:0 12px 32px rgba(27,139,255,.4)}
+.btn svg{width:17px;height:17px;flex:0 0 auto}
+.whatsapp-float{position:fixed;z-index:30;right:24px;bottom:24px;display:inline-flex;width:64px;height:64px;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.32);border-radius:50%;background:linear-gradient(135deg,#29d46f,#17b95b);color:#fff;box-shadow:0 12px 30px rgba(13,126,69,.34);transition:transform .2s ease,box-shadow .2s ease}
+.whatsapp-float:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(13,126,69,.4),0 0 0 7px rgba(38,205,105,.13)}
+.whatsapp-float svg{width:27px;height:27px}
+@media(max-width:680px){.whatsapp-float{right:16px;bottom:16px;width:62px;height:62px}.brand-logo{width:170px}}
 </style>
 </head>
 <body>
 <header><div class="wrap">
-<a class="brand" href="/">Clínica <span>Odonto Minas</span> Paracatu</a>
+<a class="brand" href="/" aria-label="Odonto Minas — início"><img class="brand-logo" src="/Logo-azul-claro.png" alt="Logo Odonto Minas"></a>
 <nav><a href="/">Início</a><a href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." rel="noopener">WhatsApp</a><a href="tel:+553836721678">Ligar</a></nav>
 </div></header>
 
@@ -126,7 +135,7 @@ footer{background:#0b2a4a;color:#dff6fa;padding:32px 0;margin-top:26px}footer a{
 <p class="crumb"><a href="/" style="color:#bdeef6">Início</a> &rsaquo; Lifting de sobrancelhas</p>
 <h1>Lifting de sobrancelhas em Paracatu</h1>
 <p>Avaliação presencial na Clínica Odonto Minas, no Centro de Paracatu/MG. Entenda quando lifting de sobrancelhas pode ser indicado, como é a avaliação e quais cuidados considerar.</p>
-<a class="btn" href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." rel="noopener">Agendar avaliação pelo WhatsApp</a>
+<a class="btn" href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." rel="noopener">Agendar avaliação pelo WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </div></section>
 
 <main><div class="wrap">
@@ -182,7 +191,7 @@ footer{background:#0b2a4a;color:#dff6fa;padding:32px 0;margin-top:26px}footer a{
 <section class="card cta">
 <h2>Agende sua avaliação em Paracatu</h2>
 <p>Fale com a Clínica Odonto Minas Paracatu pelo WhatsApp e tire suas dúvidas sobre lifting de sobrancelhas.</p>
-<a class="btn" href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." rel="noopener">Chamar no WhatsApp</a>
+<a class="btn" href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." rel="noopener">Chamar no WhatsApp <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
 </section>
 </div></main>
 
@@ -195,5 +204,6 @@ Horário: segunda a sexta, das 8h às 19h. Sábado e domingo: fechado.</p>
 <a href="https://www.facebook.com/clinicas.odontominas/" rel="noopener">Facebook clinicas.odontominas</a> ·
 <a href="/">Página inicial</a></p>
 </div></footer>
+<a class="whatsapp-float" href="https://wa.me/5538999161678?text=Ol%C3%A1%2C%20quero%20saber%20sobre%20lifting%20de%20sobrancelhas%20em%20Paracatu." target="_blank" rel="noopener noreferrer" aria-label="Agendar uma avaliação pelo WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.3 11.6a8.3 8.3 0 0 1-12.4 7.2L3.5 20l1.2-4.3a8.3 8.3 0 1 1 15.6-4.1Z" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"/><path d="M8.8 7.7c.2-.5.4-.5.7-.5h.5c.2 0 .4.1.5.4l.8 1.8c.1.3.1.5-.1.7l-.6.7c-.2.2-.2.4-.1.6.4.7 1.1 1.4 1.8 1.8.2.1.4.1.6-.1l.7-.6c.2-.2.4-.2.7-.1l1.8.8c.3.1.4.3.4.5v.5c0 .3 0 .6-.5.7-.8.3-2.6.1-4.6-1.6-2.3-2-3-4.2-2.6-5.6Z" fill="currentColor"/></svg></a>
 </body>
 </html>
