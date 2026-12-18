@@ -1112,3 +1112,12 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 @media(max-width:900px){
 .nav-links{bottom:0;max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-bottom:32px}
 }
+
+@media(max-width:900px){
+.nav-links{bottom:auto}
+.nav-links.is-open{height:calc(100dvh - 69px);max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+}
+
+
+
+
