@@ -51,3 +51,22 @@ navLinks.querySelectorAll("a").forEach((link) => {
 });
 
 document.querySelector("#current-year").textContent = new Date().getFullYear();
+
+// Menu de procedimentos: abrir/fechar no toque (celular)
+document.querySelectorAll('.nav-dropdown-toggle').forEach(function (toggle) {
+  toggle.addEventListener('click', function () {
+    var dropdown = toggle.closest('.nav-dropdown');
+    var isOpen = dropdown.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+});
+document.querySelectorAll('.nav-dropdown-menu a').forEach(function (link) {
+  link.addEventListener('click', function () {
+    var dropdown = link.closest('.nav-dropdown');
+    if (dropdown) {
+      dropdown.classList.remove('open');
+      var toggle = dropdown.querySelector('.nav-dropdown-toggle');
+      if (toggle) toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
