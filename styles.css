@@ -1104,3 +1104,6 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 .nav-dropdown-menu{position:static;transform:none;width:100%;max-width:none;min-width:0;box-sizing:border-box;grid-template-columns:1fr;gap:0;margin:4px 0 14px;padding:8px;overflow:visible}
 .nav-dropdown-menu a{white-space:normal;font-size:15px;padding:12px 14px}
 }
+@media(max-width:900px){
+.nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu,.nav-dropdown.open .nav-dropdown-menu{position:static;left:auto;transform:none;width:100%;max-width:none;min-width:0;grid-template-columns:1fr}
+}
