@@ -1,9 +1,9 @@
-// Telefone informado pela clínica: 38 9916-1678.
-const WHATSAPP_NUMBER = "553899161678";
+// Telefone informado pela clínica: 38 99916-1678.
+const WHATSAPP_NUMBER = "5538999161678";
 // Informe o endereço completo do perfil, por exemplo: "https://www.instagram.com/seuperfil/".
 const INSTAGRAM_URL = "https://www.instagram.com/clinicas.odontominas/";
 
-const appointmentMessage = "Olá! Gostaria de agendar uma avaliação gratuita na Odonto Minas.";
+const appointmentMessage = "Olá! Gostaria de agendar uma avaliação na Odonto Minas.";
 const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(appointmentMessage)}`;
 
 document.querySelectorAll(".whatsapp-link").forEach((link) => {
