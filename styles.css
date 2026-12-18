@@ -1107,3 +1107,8 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 @media(max-width:900px){
 .nav-dropdown:hover .nav-dropdown-menu,.nav-dropdown:focus-within .nav-dropdown-menu,.nav-dropdown.open .nav-dropdown-menu{position:static;left:auto;transform:none;width:100%;max-width:none;min-width:0;grid-template-columns:1fr}
 }
+
+/* Correção mobile: permitir rolar o painel do menu */
+@media(max-width:900px){
+.nav-links{bottom:0;max-height:calc(100dvh - 69px);overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-bottom:32px}
+}
