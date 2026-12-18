@@ -1096,3 +1096,11 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 
 
 
+
+/* Correção mobile: submenu de procedimentos em largura total */
+@media(max-width:900px){
+.nav-dropdown{width:100%;align-self:stretch;flex:0 0 auto}
+.nav-dropdown-toggle{width:100%;justify-content:space-between;padding:14px 0;font-size:17px;text-align:left}
+.nav-dropdown-menu{position:static;transform:none;width:100%;max-width:none;min-width:0;box-sizing:border-box;grid-template-columns:1fr;gap:0;margin:4px 0 14px;padding:8px;overflow:visible}
+.nav-dropdown-menu a{white-space:normal;font-size:15px;padding:12px 14px}
+}
