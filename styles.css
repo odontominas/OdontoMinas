@@ -1121,3 +1121,10 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 
 
 
+
+/* Correção mobile: painel do menu em altura total e rolável */
+@media(max-width:680px){
+.nav-links{top:69px;bottom:0;height:calc(100dvh - 69px);max-height:none;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y;padding-bottom:32px}
+.nav-links.is-open{display:flex;flex-direction:column;align-items:stretch}
+.nav-links>*{flex:0 0 auto;flex-shrink:0}
+}
