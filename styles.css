@@ -1083,3 +1083,16 @@ body.menu-open .whatsapp-float { visibility: hidden; }
 .nav-dropdown-menu{position:static;transform:none;min-width:0;width:100%;opacity:1;visibility:visible;box-shadow:none;margin-top:10px}
 .nav-dropdown-menu a{white-space:normal}
 }
+
+/* Correção: submenu de procedimentos fechado no celular */
+@media(max-width:900px){
+.nav-dropdown-menu{display:none}
+.nav-dropdown.open .nav-dropdown-menu{display:grid}
+.nav-dropdown.open .nav-dropdown-toggle span{transform:rotate(180deg)}
+}
+
+
+
+
+
+
